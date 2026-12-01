@@ -102,3 +102,4 @@ plt.show())
 
 
 ### Result:
+Thus Cluster and Visitor Segmentation for Navigation patterns are exicuted successfully
