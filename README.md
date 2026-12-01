@@ -73,6 +73,7 @@ for i in range(k):
 ```
 ### Output:
 <img width="691" height="709" alt="image" src="https://github.com/user-attachments/assets/95659a11-8cc8-410e-b7ef-a41cd79a90c4" />
+<img width="531" height="741" alt="image" src="https://github.com/user-attachments/assets/e51376d0-8abc-41c8-8913-d3dab7110fdf" />
 
 ### Visualization:
 ```python
@@ -98,7 +99,6 @@ plt.show())
 ```
 ### Output:
 <img width="1007" height="785" alt="image" src="https://github.com/user-attachments/assets/02dc5437-b5ce-4add-a5c8-8aa7e761fa72" />
-<img width="531" height="741" alt="image" src="https://github.com/user-attachments/assets/e51376d0-8abc-41c8-8913-d3dab7110fdf" />
 
 
 ### Result:
